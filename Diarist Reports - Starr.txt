@@ -2,12 +2,21 @@ Diarist Contact: Aidan Starr, starraidanm@gmail.com , ams79295@email.vccs.edu , 
 GitHub training camp
 Discord GC (?)
 Message GC (confirmed)
-Emails: starraidanm@gmail.com (Starr), 
+Emails: starraidanm@gmail.com (Starr), cmsdarden@gmail.com (Darden), 
 PM: Johnson (GitHub Fork [added all collaborators], group chat [text], understand/articulate functionality of each role + program)
-Diarist: Starr (document history of progress & why decisions are made)
+Diarist: Starr (document history of progress & why decisions are made, set up Zoom meeting for team members)
 Testers: Kines, Lizarraga 
 SE: Peters, Horan 
 Documentor: Darden (README)
 TCC Joint-Use Library: M-F – 8am-7pm S -- 9am-5pm
 Canvas Message sent to absent/ALL team members (12/2/2026, 10:38 AM EST) 
+Office Hours for Professor: Virtual ONLY Monday + Friday 4pm-5pm
 
+Availability:
+  Starr: 
+  Johnson: 
+  Kines:
+  Lizarraga:
+  Peters:
+  Horan:
+  Darden:
