@@ -15,6 +15,12 @@ Office Hours for Professor: Virtual ONLY Monday + Friday 4pm-5pm
 Availability:
   Starr: 
   Johnson: 
+  #Thursday: 4:30pm to 10pm
+  #Friday: 2:30pm-5:30pm
+  #Saturday: 5pm-9pm
+  #Sunday: 3pm-7pm - can extend later 
+  #Monday: During class, during Cartledge's office hours 
+  #Tuesday: 4:30pm to 1am
   Kines:
   Lizarraga:
   Peters:
