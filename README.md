@@ -9,7 +9,7 @@ Starr - Our dutiful diarist. He is documenting EVERYTHING we do from the start t
     - Overall assignment is already stated, yet other tasks may vary
 Kines - One of our testers.
 
-Licarraga - Our second tester.
+Lizarraga - Our second tester.
 
 Peters - One of our software engineers.
 
