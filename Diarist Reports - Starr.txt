@@ -25,7 +25,7 @@ Availability:
   #Tuesday: 4:30pm to 1am
   Kines:
   #Thursday: 3:30pm to 7pm
-  #Friday: will get back on that
+  #Friday: 11am to 7pm
   #Saturday: 11am to 7pm
   #Sunday: 11am to 7pm
   #Monday: 9:00am to 7pm
