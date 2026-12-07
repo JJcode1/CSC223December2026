@@ -19,10 +19,10 @@ The database is persistent, meaning information is saved between program executi
 
 - Written in Java.
 - Persistent database storage.
-- Create and manage client records.
-- Retrieve records using unique identifiers or search criteria.
+- Create client records.
+- Retrieve records using unique start and end markers(i.e <System>...</System>)I 
 - Update existing client information.
-- Delete individual records or records matching specific criteria.
+- Delete individual records matching specific criteria.
 - Process multiple database operations through a control file.
 - Support for Base64-encoded data.
 - Support for comments and system-level commands.
@@ -33,7 +33,7 @@ Each client record can contain the following information:
 
 | Field | Description |
 |---|---|
-| CRMID | Unique identifier assigned to each client |
+| CRMID | Unique numeric identifier assigned to each client |
 | GivenName | Client's first name |
 | Surname | Client's last name |
 | Telephone | Client's telephone number |
@@ -61,10 +61,9 @@ Data within the control file can be provided as plain text or Base64-encoded str
 
 ### Requirements
 
-- Java Development Kit (JDK).
-- Git.
-- Access to the team's GitHub repository.
-- A compatible development environment or terminal.
+- Java scripting language.
+- Git and access to the team's GitHub repository.
+- A compatible IDE(IntelliJ, VS code, etc etc).
 
 ### Installation
 
@@ -86,7 +85,7 @@ When creating a control file, keep the following requirements in mind:
 - Lines beginning with `#` are treated as comments and ignored.
 - Commands must use their appropriate opening and closing markers.
 - Base64-encoded data may span multiple lines.
-- The application processes commands until an Exit command is encountered or the end of the file is reached.
+- The application processes commands until an Exit marker is encountered or the end of the file is reached.
 
 ## Development Team
 
@@ -112,7 +111,7 @@ Additional documentation will be provided as the project progresses.
 
 ## Project Status
 
-This project is being developed as part of the CSC-223 course requirements. Features, instructions, and documentation may be updated as development and testing continue.
+This project is being developed as part of the CSC-223 Data Structure & Algorithms course requirements. Features, instructions, and documentation may be updated as development and testing continue.
 
 ---
 
