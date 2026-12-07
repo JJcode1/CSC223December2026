@@ -4,7 +4,7 @@
 
 This project is a Java-based Client Relationship Management (CRM) system developed for CSC-223: Data Structures and Analysis of Algorithms at Tidewater Community College.
 
-The purpose of this application is to create, manage, and retrieve client information through a persistent database. The system uses a control file to process instructions and perform database operations.
+The purpose of this application is to create, retrieve, update, and delete client information through a persistent database. The system uses a control file to process instructions and perform database operations.
 
 The application supports the four basic database operations, commonly known as CRUD:
 
