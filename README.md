@@ -95,12 +95,12 @@ This project was developed collaboratively by the following team members:
 | Team Member | Role | Responsibility |
 |---|---|---|
 | Johnson | Program Manager | Oversees the project and coordinates the development team. |
-| [Your Name] | Documenter | Creates and maintains project documentation, including the README and user manual. |
-| Starr | Diarist | Maintains the project's development diary and records team progress. |
-| Kines | Tester | Tests application functionality and identifies potential issues. |
+| Darden  | Documenter | Creates and maintains project documentation, including the README and user manual. |
+| Starr   | Diarist | Maintains the project's development diary and records team progress. |
+| Kines   | Tester | Tests application functionality and identifies potential issues. |
 | Lizarrage | Tester | Tests application functionality and identifies potential issues. |
-| Peters | Software Engineer | Develops and maintains the CRM application. |
-| Horan | Software Engineer | Develops and maintains the CRM application. |
+| Peters  | Software Engineer | Develops and maintains the CRM application. |
+| Horan   | Software Engineer | Develops and maintains the CRM application. |
 
 ## Project Documentation
 
