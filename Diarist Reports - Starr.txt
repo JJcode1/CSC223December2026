@@ -39,5 +39,4 @@ Monday 12/7/2026
 https://1drv.ms/w/c/e046ffc29652f68b/IQATt-ayIsQmTIV4krk3c6W_AV_mCe50P-kG-Bbc6W0u8UY?e=gwJSWk <-- Zoom Meeting Transcript (Yellow highlights are points I found to be important)
 Data Structure Chosen: ArrayList
 Added 2 README example files for Darden to look at (not needed for final, just for reference)
-
-
+Finished parsing through transcript for important data (with help from Johnson; also made it neater)
