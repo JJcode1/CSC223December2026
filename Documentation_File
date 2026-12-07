@@ -1,0 +1,76 @@
+### Application Startup
+
+When the application starts, the user is prompted to enter the name of the control file they want to open.
+
+The application then attempts to locate and read the specified file. Once the file is successfully opened, its contents are loaded into a list of strings and passed to the control parser.
+
+The control parser is responsible for examining the contents of the file and identifying the commands that need to be executed.
+
+If the application cannot locate or read the specified file, an error message is displayed.
+
+**Current implementation:** The application uses Java's Scanner, Files, and Path classes to receive the filename and read the control file.
+
+### Client Record Structure
+
+The CRM application uses a Java class called `CRMEntry` to represent individual client records.
+
+Each record contains five pieces of information:
+
+- CRMID
+- Given Name
+- Surname
+- Telephone
+- PostCode
+
+The CRMID is stored as plaintext and is used to identify individual client records. The remaining four fields are encoded using Base64 when records are written to the database and decoded when records are retrieved.
+
+Each client record is represented as a `CRMEntry` object and can be stored in an ArrayList for access and management by the application.
+
+### Base64 Encoding and Decoding
+
+The CRM application uses Base64 encoding to represent client information when storing records in the database.
+
+The application uses two methods to handle this process:
+
+**Encoding:** The `encode()` method converts readable text into a Base64-encoded string before it is saved.
+
+**Decoding:** The `decode()` method converts Base64-encoded information back into readable text when a record is retrieved.
+
+The CRMID is not encoded. The given name, surname, telephone number, and postal code are encoded.
+
+This process allows the application to maintain a consistent format when saving and retrieving client records.
+
+### Database Management
+
+The CRM application uses file handling to maintain persistent client records.
+
+Two primary methods are responsible for managing the database:
+
+**Reading the Database**
+
+The `readDatabase()` method opens the specified database file and reads its contents one line at a time. Each line is converted into a `CRMEntry` object using the `parseLine()` method. The resulting objects are then added to an ArrayList.
+
+**Writing to the Database**
+
+The `writeDatabase()` method saves the contents of the ArrayList to the specified database file. Each `CRMEntry` object is converted into a formatted line using the `createLine()` method before being written.
+
+Both methods include exception handling to identify problems when reading or writing files.
+
+This allows client records to remain saved between application executions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
