@@ -20,7 +20,7 @@ The database is persistent, meaning information is saved between program executi
 - Written in Java.
 - Persistent database storage.
 - Create client records.
-- Retrieve records using unique start and end markers(i.e <System>...</System>) 
+- Retrieve records using unique start and end markers(i.e "<System>...</System>") 
 - Update existing client information.
 - Delete individual records matching specific criteria.
 - Process multiple database operations through a control file.
